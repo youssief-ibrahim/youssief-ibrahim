@@ -6,7 +6,9 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Backend%20.NET%20Developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20Engineer;Full%20Stack%20Developer;Always%20Learning%20New%20Things&font=Fira%20Code&center=true&width=500&height=45&color=f75c7e&vCenter=true&size=22">
+  </a>
 </p>
 
 ---
@@ -29,9 +31,9 @@
 
 ## 👩‍💻 About Me
 
-* 🏢 I'm a Backend .NET Developer
+* 🏢 I'm a Full Stack .NET Developer
 * 👨‍💻 CS Graduated, I'm constantly learning and exploring new technologies to improve my skills.
-* 💬 Ask me about my experience with C#, ASP.NET API, and EF Core, or anything related to Backend.
+* 💬 Ask me about my experience with C#, ASP.NET API, and EF Core, Angular or anything related to Full Stack.
 
 ---
 
